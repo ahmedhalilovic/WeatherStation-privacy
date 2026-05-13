@@ -1,2 +1,0 @@
-# WeatherStation-privacy
-Privacy policy
